@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data
+*.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

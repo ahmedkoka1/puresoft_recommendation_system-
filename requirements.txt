@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo
+qdrant-client
+sentence-transformers
+torch
+pandas
+numpy
+python-dotenv
+tqdm
+
